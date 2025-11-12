@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Inimigo
+comment1.params=
+comment1.target=void\ act()
+comment2.params=dano
+comment2.target=void\ levarDano(int)
+comment3.params=distancia\ atacante
+comment3.target=void\ sofrerKnockback(int,\ greenfoot.Actor)
+comment4.params=
+comment4.target=void\ morrer()
+numComments=5

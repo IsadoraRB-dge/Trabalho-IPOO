@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=MundoBase
+comment0.text=\r\n\ A\ "Planta"\ de\ todas\ as\ fases.\r\n\ Define\ o\ CONTRATO\:\ "Toda\ fase\ DEVE\ ter\ o\ m\u00E9todo\ inimigoFoiDerrotado()"\r\n
+comment1.params=largura\ altura\ tamCelula
+comment1.target=MundoBase(int,\ int,\ int)
+comment2.params=inimigoMorto
+comment2.target=void\ inimigoFoiDerrotado(Inimigo)
+comment2.text=\r\n\ O\ CONTRATO.\r\n\ Este\ m\u00E9todo\ \u00E9\ abstrato,\ for\u00E7ando\ Fase1,\ Fase2,\ etc.\r\n\ a\ escreverem\ sua\ pr\u00F3pria\ l\u00F3gica\ para\ esta\ a\u00E7\u00E3o.\r\n
+numComments=3

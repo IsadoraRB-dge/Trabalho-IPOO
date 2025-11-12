@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Item
+comment0.text=\r\n\ O\ "Contrato".\ Qualquer\ classe\ que\ herdar\ (extends)\ de\ Item\r\n\ \u00E9\ OBRIGADA\ a\ implementar\ seu\ pr\u00F3prio\ m\u00E9todo\ atacar().\r\n
+comment1.params=portador
+comment1.target=void\ atacar(Player)
+numComments=2

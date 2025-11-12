@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=TelaInicial
+comment1.params=
+comment1.target=TelaInicial()
+comment1.text=\r\n\ Construtor\ para\ a\ classe\ TelaInicial.\r\n\ Define\ o\ tamanho\ do\ mundo\ e\ adiciona\ textos\ de\ instru\u00E7\u00E3o.\r\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ O\ m\u00E9todo\ 'act'\ \u00E9\ chamado\ continuamente\ e\ \u00E9\ usado\ para\ verificar\ comandos.\r\n
+numComments=3

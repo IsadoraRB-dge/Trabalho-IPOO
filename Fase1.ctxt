@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Fase1
+comment1.params=
+comment1.target=Fase1()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=valor
+comment3.target=void\ adicionarPontuacao(int)
+comment4.params=
+comment4.target=void\ mostrarPontuacao()
+comment5.params=
+comment5.target=void\ checarCondicaoVitoria()
+comment6.params=
+comment6.target=int\ getPontuacao()
+comment7.params=
+comment7.target=void\ spawnArma()
+comment8.params=
+comment8.target=void\ spawnInimigos()
+comment9.params=inimigoMorto
+comment9.target=void\ inimigoFoiDerrotado(Inimigo)
+numComments=10

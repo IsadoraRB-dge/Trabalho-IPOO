@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=Pistola
+comment1.params=
+comment1.target=Pistola()
+comment2.params=portador
+comment2.target=void\ usar(greenfoot.Actor)
+numComments=3

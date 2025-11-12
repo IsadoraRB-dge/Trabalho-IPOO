@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=TelaFimDeJogo
+comment1.params=pontuacaoFinal\ vitoria
+comment1.target=TelaFimDeJogo(int,\ boolean)
+comment2.params=
+comment2.target=void\ act()
+numComments=3

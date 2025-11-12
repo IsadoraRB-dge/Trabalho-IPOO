@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Arma
+comment1.params=portador
+comment1.target=void\ usar(greenfoot.Actor)
+comment2.params=
+comment2.target=boolean\ podeAtirar()
+comment3.params=
+comment3.target=void\ resetarCooldown()
+numComments=4

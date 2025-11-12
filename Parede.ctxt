@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Parede
+comment0.text=\r\n\ Parede\:\ Um\ obst\u00E1culo\ s\u00F3lido\ que\ bloqueia\ o\ movimento\ do\ Player.\r\n
+comment1.params=
+comment1.target=Parede()
+numComments=2

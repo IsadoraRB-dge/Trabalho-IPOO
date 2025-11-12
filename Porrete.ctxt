@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Porrete
+comment0.text=\r\n\ Um\ Bast\u00E3o,\ que\ \u00E9\ um\ tipo\ de\ Item.\r\n
+comment1.params=portador
+comment1.target=void\ atacar(Player)
+numComments=2

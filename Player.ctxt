@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Player
+comment0.text=\r\n\ \r\n
+comment1.params=
+comment1.target=void\ act()
+comment2.params=
+comment2.target=Player()
+comment3.params=
+comment3.target=void\ mover()
+comment4.params=
+comment4.target=void\ Ataque()
+comment5.params=alcance
+comment5.target=java.util.List\ getInimigosNoAlcance(int)
+comment6.params=dano
+comment6.target=void\ levarDano(int)
+comment7.params=distancia\ atacante
+comment7.target=void\ sofrerKnockback(int,\ greenfoot.Actor)
+comment8.params=
+comment8.target=void\ morrer()
+comment9.params=
+comment9.target=void\ checarPickupArma()
+numComments=10
